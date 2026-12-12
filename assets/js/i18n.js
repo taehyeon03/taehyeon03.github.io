@@ -6,7 +6,7 @@
  * To add or change a translated string: give the element a data-i18n="key"
  * attribute in index.html and add the same key to KO.
  *
- * Language priority: ?lang=ko|en in the URL > last choice (localStorage) > browser language.
+ * Language priority: ?lang=ko|en in the URL > last choice (localStorage) > English (default).
  */
 (function () {
 	'use strict';
@@ -39,8 +39,8 @@
 		secProjects: '프로젝트',
 		proj1Title: 'PEFT 기반 파인튜닝 연구',
 		proj1Period: '2026 – 현재',
-		proj1Desc: '대규모 언어·비전 모델을 위한 파라미터 효율적 파인튜닝(PEFT) 기법 연구',
-		proj1Status: '상태: <em>진행 중</em> — 세부 내용 추후 업데이트 예정',
+		proj1Desc: '아주 적은 학습 파라미터로 대규모 언어 모델을 적응시키는 파라미터 효율적 파인튜닝(PEFT) 및 gradient-free 가중치 섭동 연구',
+		proj1Status: '성과: 논문 <b>AAAI-27 게재 승인</b> — "Not the Dimension, the Norm"',
 
 		secExperience: '활동',
 		exp2Title: '글로벌 버디 프로그램 — 멘토',
@@ -94,7 +94,7 @@
 		if (q === 'ko' || q === 'en') return q;
 		var saved = safeGet();
 		if (saved === 'ko' || saved === 'en') return saved;
-		return (navigator.language || '').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en';
+		return 'en';
 	}
 
 	function setLang(lang) {

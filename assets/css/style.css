@@ -499,3 +499,17 @@ html[lang="ko"] .resume-name {
         grid-column: auto;
     }
 }
+
+/* ======= Publication badge ======= */
+.badge-accepted {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 8px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    color: #1f6f43;
+    background: #e3f4ea;
+    border-radius: 10px;
+    vertical-align: middle;
+}
